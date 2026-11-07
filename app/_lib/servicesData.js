@@ -28,30 +28,31 @@ export const services = [
   {
     slug: "whale-watching",
     images: [
-      "/whale-watching.png",
-      "https://images.unsplash.com/photo-1568402102990-bc541580b59f?w=1000&q=80",
-      "https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1000&q=80"
+      "/whale-watching/tour-hero.jpeg",
+      "/whale-watching/tour-boat.jpeg",
+      "/whale-watching/tour-dolphins.jpeg",
+      "/whale-watching/tour-tail.jpeg"
     ],
     alt: "Whale Watching in Mirissa",
     label: "Ocean Experience",
     title: "Whale Watching Tours",
-    desc: "Experience the thrill of whale watching in Mirissa, one of the best places in the world to spot blue whales and dolphins in their natural habitat. Rate is 50 USD per adult.",
-    fullDesc: "Mirissa is globally renowned as one of the best locations for whale watching. The deep waters off the Southern Coast of Sri Lanka host a rich variety of marine life, making it a regular pathway for magnificent blue whales, sperm whales, fin whales, killer whales, and playful pods of spinner dolphins.\n\nAt Wayside Loft, we coordinate with the most reputable, safety-certified local tour operators licensed by the Department of Wildlife Conservation. Tours are led by expert marine naturalists who ensure responsible and respectful whale watching practices that do not disrupt the marine ecosystem. Board a comfortable, double-deck passenger boat fully equipped with safety jackets, navigation systems, and clean restrooms for a magical morning out on the Indian Ocean. We guarantee an outstanding experience with a free second trip if no whales are spotted!",
+    desc: "Experience the thrill of whale watching in Mirissa, one of the best places in the world to spot blue whales and dolphins in their natural habitat. Discounted partner rate from $48 USD.",
+    fullDesc: "Mirissa is globally renowned as one of the best locations for whale watching. The deep waters off the Southern Coast of Sri Lanka host a rich variety of marine life, making it a regular pathway for magnificent blue whales, sperm whales, fin whales, killer whales, and playful pods of spinner dolphins.\n\nAt Wayside Loft, we coordinate with the most reputable, safety-certified local tour operators licensed by the Department of Wildlife Conservation and following WDC guidelines. Tours are led by expert marine naturalists who ensure responsible and respectful whale watching practices that do not disrupt the marine ecosystem. Board a comfortable, double-deck passenger boat fully equipped with safety jackets, navigation systems, and clean restrooms for a magical morning out on the Indian Ocean. We guarantee an outstanding experience with a free second trip if no whales are spotted!",
     highlights: [
-      "Adults & Children (12+ years): $50 USD (Includes $20 Wildlife Tax)",
-      "Children (5 - 11.99 years): $25 USD (Includes $10 Wildlife Tax)",
-      "Infants (under 5 years): Free of Charge",
+      "Adults (12+ years): $48 USD (Regular $60 - 20% discount)",
+      "Children (5 - 11.99 years): $24 USD (Regular $30 - 20% discount)",
+      "Infants (under 4 years): Free of Charge",
       "Sightings Guarantee: Free second trip if no whales/dolphins are spotted",
-      "Wildlife Conservation Department approved boat & certified safety jackets",
-      "Complimentary breakfast pack and mineral water provided onboard",
+      "WDC UK Guidelines strictly followed & certified safety jackets",
+      "Complimentary breakfast pack, fruit platter and mineral water provided onboard",
       "Motion sickness prevention tablets (Avomine) available"
     ],
     details: [
-      { key: "Adults (12+ yrs)", value: "$50 USD (incl. $20 wildlife tax)" },
-      { key: "Children (5-11.99 yrs)", value: "$25 USD (incl. $10 wildlife tax)" },
-      { key: "Infants (under 5 yrs)", value: "Free of charge" },
-      { key: "Departure Time", value: "6:00 AM (Pick-up from guest house)" },
-      { key: "Includes", value: "Boat tickets, safety gear, breakfast packet, insurance" }
+      { key: "Adults (12+ yrs)", value: "$48 USD (Save 20% online)" },
+      { key: "Children (5-11.99 yrs)", value: "$24 USD (Save 20% online)" },
+      { key: "Infants (under 4 yrs)", value: "Free of charge" },
+      { key: "Departure Time", value: "6:30 AM (Pick-up 6:00 AM from Wayside Loft)" },
+      { key: "Includes", value: "Boat tickets, safety gear, breakfast pack, tropical fruits, insurance" }
     ]
   },
   {

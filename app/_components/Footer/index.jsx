@@ -47,6 +47,8 @@ function Footer() {
               {[
                 { href: "/", label: "Home" },
                 { href: "/rooms", label: "Rooms" },
+                { href: "/whale-watching", label: "Whale Watching Boat Tour" },
+                { href: "/scooter-rental", label: "Scooter Rental Mirissa" },
                 { href: "/reach-service", label: "Reach Service" },
                 { href: "/blog", label: "Blog & Travel Guides" },
                 { href: "/contact", label: "Contact Us" },

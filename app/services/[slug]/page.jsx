@@ -28,6 +28,12 @@ export default function ServiceDetails({ params }) {
   if (params.slug === "reach-service") {
     redirect("/reach-service");
   }
+  if (params.slug === "whale-watching") {
+    redirect("/whale-watching");
+  }
+  if (params.slug === "scooter-rental") {
+    redirect("/scooter-rental");
+  }
 
   const service = services.find((s) => s.slug === params.slug);
   if (!service) notFound();

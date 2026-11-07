@@ -17,6 +17,8 @@ function Navbar({ user, signOutAction }) {
   const links = [
     { href: "/", label: "Home" },
     { href: "/rooms", label: "Rooms" },
+    { href: "/whale-watching", label: "Whale Watching" },
+    { href: "/scooter-rental", label: "Scooter Rental" },
     { href: "/reach-service", label: "Reach Service" },
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact Us" },
