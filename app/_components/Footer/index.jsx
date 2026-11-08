@@ -16,9 +16,9 @@ function Footer() {
               <Image
                 src="/wayside-loft-logo-white.png"
                 alt="Wayside Loft Mirissa Logo"
-                width={963}
-                height={527}
-                className="h-16 sm:h-20 w-auto object-contain"
+                width={943}
+                height={515}
+                className="h-14 sm:h-16 w-auto object-contain"
               />
             </Link>
             <p className="text-[13.5px] leading-relaxed text-[#B0A99F]">

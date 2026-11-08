@@ -39,6 +39,21 @@ const nextConfig = {
     ],
   },
 
+  async redirects() {
+    return [
+      {
+        source: "/reach-service",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/services/reach-service",
+        destination: "/",
+        permanent: true,
+      },
+    ];
+  },
+
   async headers() {
     return [
       {
