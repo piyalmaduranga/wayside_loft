@@ -25,9 +25,6 @@ export async function generateMetadata({ params }) {
 }
 
 export default function ServiceDetails({ params }) {
-  if (params.slug === "reach-service") {
-    redirect("/reach-service");
-  }
   if (params.slug === "whale-watching") {
     redirect("/whale-watching");
   }

@@ -1,5 +1,6 @@
 import { getAllRooms } from "./_lib/supabase/rooms";
 import { services } from "./_lib/servicesData";
+import { blogPosts } from "./_lib/blogsData";
 
 export default async function sitemap() {
   const baseUrl = process.env.NEXT_PUBLIC_APP_URL || "https://waysideloft.com";
@@ -21,6 +22,13 @@ export default async function sitemap() {
 
   const serviceUrls = services?.map((s) => ({
     url: `${baseUrl}/services/${s.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.7,
+  })) || [];
+
+  const blogUrls = blogPosts?.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly",
     priority: 0.7,
@@ -52,9 +60,9 @@ export default async function sitemap() {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/reach-service`,
+      url: `${baseUrl}/blog`,
       lastModified: new Date(),
-      changeFrequency: "monthly",
+      changeFrequency: "weekly",
       priority: 0.8,
     },
     {
@@ -65,5 +73,6 @@ export default async function sitemap() {
     },
     ...roomUrls,
     ...serviceUrls,
+    ...blogUrls,
   ];
 }

@@ -179,23 +179,23 @@ export default function BlogListingPage() {
               Experience Mirissa Effortlessly
             </span>
             <h3 className="font-serif text-3xl sm:text-4xl text-white font-medium leading-tight">
-              Ready to Explore Mirissa on Two Wheels or Need Arrival Assistance?
+              Ready to Explore Mirissa on Two Wheels or Encounter Ocean Giants?
             </h3>
             <p className="text-white/80 font-sans text-sm sm:text-base leading-relaxed">
-              Rent a modern automatic scooter for just 2,500 LKR/day with free hotel delivery, or request our dedicated Reach Service for airport & station pickups.
+              Rent a brand new red 110cc automatic scooter for 2,500 LKR/day, or reserve your Whale Watching safari with Wayside Loft partner rates.
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <Link
-                href="/services/scooter-rental"
+                href="/scooter-rental"
                 className="px-6 py-3.5 bg-[#C4A87A] hover:bg-[#A8895E] text-white font-sans text-xs font-bold uppercase tracking-wider rounded-full transition-all shadow-md"
               >
                 Scooter Rental (2,500 LKR)
               </Link>
               <Link
-                href="/reach-service"
+                href="/whale-watching"
                 className="px-6 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-sans text-xs font-bold uppercase tracking-wider rounded-full transition-all"
               >
-                Explore Reach Service
+                Whale Watching Tour ($48)
               </Link>
             </div>
           </div>

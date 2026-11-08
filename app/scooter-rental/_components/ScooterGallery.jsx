@@ -5,28 +5,28 @@ import Image from "next/image";
 
 const images = [
   {
-    src: "/scooter-rental.png",
-    title: "Modern 110cc – 125cc Automatic Scooters",
-    tag: "Wayside Fleet",
-    desc: "Clean, serviced, fuel-efficient Japanese & Indian automatic scooters ready with phone mount and helmets.",
+    src: "/scooter-rental/tourists-on-red-honda-dio.jpg",
+    title: "Foreign Travelers on Red Honda Dio in Mirissa",
+    tag: "Guest Experience",
+    desc: "Happy international guests equipped with full safety helmets, backpacks, and brand new red Honda Dio scooter exploring Sri Lanka's south coast.",
   },
   {
-    src: "/scooter-rental/scooter-coast.jpg",
-    title: "Coastline Exploration Along Southern Coast",
-    tag: "Scenic Rides",
-    desc: "Effortlessly cruise between Mirissa Beach, Coconut Tree Hill, Secret Beach, and Weligama Bay surf breaks.",
+    src: "/scooter-rental/wayside-honda-dio-red.webp",
+    title: "Brand New Red Honda Dio 110cc Fleet",
+    tag: "Wayside Loft Scooters",
+    desc: "Our showroom-condition, brand-new red 110cc automatic Honda Dio scooters parked at Wayside Loft. Fully licensed, serviced, and meticulously maintained.",
   },
   {
-    src: "/scooter-rental/scooter-tropical.jpg",
-    title: "Freedom to Discover Hidden Gems",
-    tag: "Palm Roads",
-    desc: "Skip waiting on tuk-tuks and discover inland lagoons, cinnamon plantations, and tranquil coastal cafes.",
+    src: "/scooter-rental/honda-dio-scooter-dock.jpg",
+    title: "Enjoy Your Ride Along Scenic Waterways",
+    tag: "Smooth Performance",
+    desc: "Red Honda Dio automatic scooter built for comfort, lightweight handling, and effortless coastal and nature cruises.",
   },
   {
-    src: "/scooter-rental/scooter-adventure.jpg",
-    title: "Complimentary Sanitized Safety Helmets",
-    tag: "100% Road Safety",
-    desc: "We supply clean, certified safety helmets for both rider and pillion passenger with every rental.",
+    src: "/scooter-rental/honda-dio-lifestyle-beach.jpg",
+    title: "Pack More Fun into Every Day",
+    tag: "Coastal Freedom",
+    desc: "Experience the joy and freedom of tropical Sri Lankan beach hopping with reliable, fuel-efficient 110cc automatic power.",
   },
 ];
 

@@ -40,9 +40,7 @@ function Blog() {
                 </p>
                 <Link
                   href={
-                    s.slug === "reach-service"
-                      ? "/reach-service"
-                      : s.slug === "whale-watching"
+                    s.slug === "whale-watching"
                       ? "/whale-watching"
                       : s.slug === "scooter-rental"
                       ? "/scooter-rental"

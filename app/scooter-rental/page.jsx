@@ -96,8 +96,8 @@ export default function ScooterRentalPage() {
         {/* Background Image with Overlay */}
         <div className="absolute inset-0 z-0 opacity-40">
           <Image
-            src="/scooter-rental/scooter-coast.jpg"
-            alt="Wayside Loft Scooter Rental Mirissa"
+            src="/scooter-rental/tourists-on-red-honda-dio.jpg"
+            alt="Foreign tourists riding red Honda Dio scooter in Mirissa"
             fill
             className="object-cover object-center"
             priority
@@ -163,14 +163,14 @@ export default function ScooterRentalPage() {
             {/* Feature Image */}
             <div className="lg:col-span-5 relative h-72 sm:h-96 rounded-3xl overflow-hidden border border-border/60 bg-[#FAF9F5] shadow-sm">
               <Image
-                src="/scooter-rental.png"
-                alt="Wayside Loft Modern Scooter"
+                src="/scooter-rental/wayside-honda-dio-red.webp"
+                alt="Brand new red Honda Dio 110cc scooters at Wayside Loft"
                 fill
-                className="object-contain p-6"
+                className="object-cover"
                 priority
               />
-              <div className="absolute top-4 left-4 bg-[#0E0D0B] text-white px-3.5 py-1 rounded-full text-[11px] font-bold font-sans">
-                2,500 LKR / Day (~$8.50 USD)
+              <div className="absolute top-4 left-4 bg-[#0E0D0B]/90 backdrop-blur-md text-white px-3.5 py-1 rounded-full text-[11px] font-bold font-sans border border-white/20">
+                Brand New 110cc Honda Dio • 2,500 LKR / Day
               </div>
             </div>
 

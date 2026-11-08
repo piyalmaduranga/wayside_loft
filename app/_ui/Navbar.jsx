@@ -19,7 +19,6 @@ function Navbar({ user, signOutAction }) {
     { href: "/rooms", label: "Rooms" },
     { href: "/whale-watching", label: "Whale Watching" },
     { href: "/scooter-rental", label: "Scooter Rental" },
-    { href: "/reach-service", label: "Reach Service" },
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact Us" },
   ];
@@ -36,10 +35,10 @@ function Navbar({ user, signOutAction }) {
           <Image
             src="/wayside-loft-logo.png"
             alt="Wayside Loft Mirissa Logo"
-            width={943}
-            height={515}
+            width={963}
+            height={527}
             priority
-            className="h-12 sm:h-14 md:h-[58px] w-auto object-contain"
+            className="h-12 sm:h-14 md:h-[62px] w-auto object-contain drop-shadow-xs"
           />
         </Link>
 

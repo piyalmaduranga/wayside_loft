@@ -110,55 +110,30 @@ export const services = [
   {
     slug: "scooter-rental",
     images: [
-      "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q3x479QbFi2pMS0_rtZsFa80H2Wu-KPwaWUQUVdO8gCfE-kjSCSJTPu2hySjTPXI4iT_e1_jZe3tG0Mmpx3pdi3QPUh58TjsqmjswYHkCdF3rsIRAUh3wUuMvFpY3fXI_OEF1IWk8rptjS=s1360-w1360-h1020-rw",
-      "https://images.unsplash.com/photo-1508962914676-134849a727f0?w=1000&q=80",
-      "https://images.unsplash.com/photo-1558980664-769d59546b3d?w=1000&q=80"
+      "/scooter-rental/wayside-honda-dio-red.webp",
+      "/scooter-rental/tourists-riding-mirissa.jpg",
+      "/scooter-rental/foreign-tourists-scooter.jpg"
     ],
-    alt: "Scooter Rental Mirissa",
+    alt: "Scooter Rental Mirissa - Brand New Red Honda Dio 110cc",
     label: "Adventure & Travel",
     title: "Scooter Rental",
-    desc: "Explore Mirissa and the surrounding beaches at your own pace. We offer convenient scooter renting in Mirissa directly from our guest house for 2,500 LKR per day.",
-    fullDesc: "Rent a scooter directly from Wayside Loft and explore Mirissa, Weligama, and the beautiful Southern Coast of Sri Lanka at your own pace. Scooter riding is the ultimate way to feel the tropical breeze, skip local traffic, and discover hidden gems.\n\nWe provide modern, reliable automatic scooters. At any time, we can supply the bike to your hotel around the Mirissa area for your absolute convenience. All rentals include safety gear and clear terms to make your exploration smooth and memorable.",
+    desc: "Explore Mirissa and the surrounding beaches at your own pace. Brand new red 110cc automatic Honda Dio scooters directly from Wayside Loft for 2,500 LKR per day.",
+    fullDesc: "Rent a brand new red 110cc automatic Honda Dio scooter directly from Wayside Loft and explore Mirissa, Weligama, and the beautiful Southern Coast of Sri Lanka at your own pace. Scooter riding is the ultimate way to feel the tropical breeze, skip local traffic, and discover hidden gems.\n\nWe provide modern, showroom-condition automatic scooters. At any time, we can supply the bike to your hotel around the Mirissa area for your absolute convenience. All rentals include 2 clean safety helmets, phone mount for GPS, and clear terms to make your exploration smooth and memorable.",
     highlights: [
       "Rate: 2,500/- LKR per day",
+      "Brand new red 110cc automatic Honda Dio scooters",
       "Free bike supply/delivery to your hotel around Mirissa area at any time",
       "Two clean safety helmets provided with each scooter",
-      "Modern automatic scooters (110cc - 125cc models)",
-      "Flexible rental durations",
-      "Damage policy: Guest pays for actual damage repair costs"
+      "Phone mount installed for Google Maps GPS navigation",
+      "Flexible rental durations (max 3 scooters per request)",
+      "24/7 Roadside breakdown support"
     ],
     details: [
       { key: "Price", value: "2,500/- LKR per day" },
       { key: "Deposit", value: "$150 USD or Valid traveling passport" },
       { key: "Licensing", value: "International Driving License is a must" },
-      { key: "Helmets", value: "2 Helmets provided" },
+      { key: "Helmets", value: "2 Helmets provided free" },
       { key: "Delivery", value: "Free hotel supply around Mirissa" }
-    ]
-  },
-  {
-    slug: "reach-service",
-    images: [
-      "/waysideloft-room.jpg",
-      "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1000&q=80",
-      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1000&q=80"
-    ],
-    alt: "Reach Service Wayside Loft Mirissa",
-    label: "Concierge & Assistance",
-    title: "Reach Service",
-    desc: "Seamless arrival assistance, local coordination, and custom concierge services. Let us take care of every detail when you reach Mirissa.",
-    fullDesc: "The Wayside Loft Reach Service is our dedicated concierge and local assistance experience designed to make your arrival and stay in Mirissa effortless.\n\nWhether you need personal station or airport pickup coordination, luggage management, custom trip planning, scooter delivery on arrival, or local guidance, our team is at your service. Simply submit your request or reach out via WhatsApp, and we will tailor everything to your schedule.",
-    highlights: [
-      "Personalized arrival pickup & luggage assistance",
-      "Custom day itineraries and local recommendations",
-      "Direct WhatsApp coordination with our team",
-      "Pre-arrival scooter & transit setup",
-      "Flexible schedule adjustments"
-    ],
-    details: [
-      { key: "Service Type", value: "Personalized Concierge & Assistance" },
-      { key: "Availability", value: "24/7 Guest Support" },
-      { key: "Location", value: "Mirissa & Southern Coast" },
-      { key: "Booking", value: "Direct Request / WhatsApp" }
     ]
   }
 ];
