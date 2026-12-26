@@ -13,9 +13,9 @@ async function Rooms() {
           Discover our range of <strong className="text-ink font-semibold">comfortable rooms</strong> and <strong className="text-ink font-semibold">stylish accommodation</strong> in Mirissa,
           designed to make your stay truly memorable, whether for a <strong className="text-ink font-semibold">couple</strong>&apos;s retreat or <strong className="text-ink font-semibold">remote work</strong>.
         </p>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {displayRooms.map((item, index) => (
-            <RoomCard key={index} room={item} />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-7">
+          {displayRooms.map((item) => (
+            <RoomCard key={item.id} room={item} />
           ))}
         </div>
       </div>

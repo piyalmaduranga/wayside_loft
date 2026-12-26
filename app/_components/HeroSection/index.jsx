@@ -5,11 +5,16 @@ import BookingForm from "../BookingForm";
 import BookingButton from "../BookingButton";
 import Modal from "@/app/_components/Modal/Modal";
 
-const images = ["/bg.png", "/bg.png", "/bg.png", "/bg.png"];
+const images = [
+  "/hero-loft-suite.jpg",
+  "/rooms/family-loft-suite.jpg",
+  "/rooms/deluxe-room-king.jpg",
+  "/bg.png",
+];
 
 function HeroSection({ bookingSearchAction }) {
   return (
-    <Slider images={images} showArrows={false}>
+    <Slider images={images} imgPriority={true} showArrows={false}>
       <div className="container min-h-screen md:h-full flex flex-col justify-center md:flex-row md:justify-between items-center gap-10 md:gap-16 relative z-30">
 
         {/* Hero text */}

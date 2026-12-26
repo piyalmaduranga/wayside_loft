@@ -1,5 +1,146 @@
 export const blogPosts = [
   {
+    slug: "best-boutique-rooms-in-mirissa-wayside-loft-family-loft-and-deluxe-suites",
+    title: "Where to Stay in Mirissa: Inside Wayside Loft's New Family Loft & Deluxe Rooms",
+    subtitle: "Discover our newly opened architectural Family Loft Suite ($60/night) and Modern Deluxe Rooms with private kitchenettes ($50/night) — just a 5-minute walk from Mirissa Beach, Sri Lanka.",
+    excerpt: "Looking for the best guest house or boutique hotel in Mirissa? Tour Wayside Loft's brand-new duplex Family Loft Room (sleeps 4) and Deluxe Balcony Rooms with private kitchenettes, high-speed WiFi, and complimentary daily breakfast.",
+    category: "Accommodation Guide",
+    date: "December 26, 2026",
+    readTime: "6 min read",
+    keywords: [
+      "best guest house in Mirissa",
+      "Wayside Loft Mirissa rooms",
+      "family room in Mirissa",
+      "loft room Mirissa Sri Lanka",
+      "deluxe room with kitchenette Mirissa",
+      "boutique hotel near Mirissa Beach",
+      "remote work accommodation Mirissa",
+      "where to stay in Mirissa"
+    ],
+    author: {
+      name: "Wayside Loft Hospitality Team",
+      role: "Mirissa Boutique Stays",
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80"
+    },
+    coverImage: "/rooms/family-loft-suite.jpg",
+    imageAlt: "Wayside Loft Mirissa Family Loft Room with mezzanine bedroom and private kitchenette",
+    recommendedService: {
+      title: "Book Your Room Direct at Wayside Loft Mirissa",
+      price: "From $50 – $60 USD / Night (Breakfast Included)",
+      perks: [
+        "Brand-New Family Loft Suite ($60/night, sleeps 4)",
+        "New Modern Deluxe Balcony Rooms ($50/night, sleeps 2)",
+        "Private in-room kitchenette, fridge & electric kettle",
+        "Complimentary daily breakfast & high-speed WiFi",
+        "Book Now, Pay On Arrival — 5–8 min walk to Mirissa Beach"
+      ],
+      link: "/rooms",
+      ctaText: "Reserve Your Room via WhatsApp",
+      whatsappText: "Hello Wayside Loft, I read your Rooms Guide and would like to check availability for the Family Loft Room or Deluxe Room in Mirissa."
+    },
+    content: [
+      {
+        type: "paragraph",
+        text: "Finding the ideal place to stay in Mirissa, Sri Lanka means balancing tropical beachside proximity with peaceful sleep, modern design, and practical comforts. Whether you are a family traveling along the south coast, a couple planning a romantic beach escape, or a digital nomad searching for reliable remote work accommodation in Mirissa, Wayside Loft has just unveiled two brand-new signature rooms designed specifically for modern travelers."
+      },
+      {
+        type: "heading",
+        text: "1. The Brand-New Family Loft Room ($60 USD / Night • Sleeps 4)"
+      },
+      {
+        type: "paragraph",
+        text: "Inspired by contemporary tropical loft architecture, our new Family Loft Room is one of the most unique family accommodations in Mirissa. Instead of squeezing extra beds into a cramped hotel room, this spacious duplex suite uses a soaring timber-raftered double-height ceiling to create two distinct sleeping levels."
+      },
+      {
+        type: "image",
+        url: "/rooms/family-loft-suite.jpg",
+        caption: "The brand-new Family Loft Room at Wayside Loft Mirissa featuring a downstairs king bed, elevated mezzanine loft, and custom teak kitchenette."
+      },
+      {
+        type: "list",
+        items: [
+          "Two-Level Sleeping Comfort: A plush tufted king-size bed on the ground floor plus a custom wood-and-steel staircase leading up to an elevated mezzanine loft with a second full-size double bed.",
+          "Private In-Room Kitchenette: Granite countertop, stainless steel sink, refrigerator, electric kettle, glassware, and generous teak cabinetry—ideal for families with kids or longer coastal stays.",
+          "Cool & Quiet Interiors: Minimalist polished plaster walls, marble-finish floors, warm designer sconces, inverter air-conditioning, and ceiling fans.",
+          "Modern En-Suite Bathroom: Spacious tiled bathroom with hot water shower and fresh towels.",
+          "Unbeatable Value: Just $60 USD per night for up to 4 guests, including complimentary daily breakfast and free on-site parking."
+        ]
+      },
+      {
+        type: "image",
+        url: "/rooms/family-loft-mezzanine.jpg",
+        caption: "Upstairs mezzanine loft bedroom with warm timber rafters, overlooking the living and kitchenette area below."
+      },
+      {
+        type: "heading",
+        text: "2. The Brand-New Deluxe Room 03 ($50 USD / Night • Sleeps 2)"
+      },
+      {
+        type: "paragraph",
+        text: "Crafted for couples, solo travelers, and remote workers who appreciate minimalist boutique aesthetics, our newly completed Deluxe Room 03 pairs airy natural light with warm Sri Lankan teak woodwork and private outdoor balcony space."
+      },
+      {
+        type: "image",
+        url: "/rooms/deluxe-room-king.jpg",
+        caption: "Wayside Loft Deluxe Room 03 with a plush tufted king bed, inverter A/C, balcony doors, and private kitchenette."
+      },
+      {
+        type: "list",
+        items: [
+          "Restful King-Size Suite: Deep-cushioned wooden bed with upholstered headboard, crisp linens, blackout curtains, inverter A/C, and ceiling fan.",
+          "Dedicated Dining & Remote Work Setup: A bright marble-top table with two ergonomic chairs next to floor-to-ceiling sliding glass balcony doors—perfect for morning coffee or laptop work over high-speed WiFi.",
+          "Self-Catering Kitchenette: Full mini-pantry with stainless steel sink, mini fridge, electric kettle, and teak wall cabinets so you can store tropical fruits or brew fresh Ceylon tea anytime.",
+          "Great Value Boutique Rate: Only $50 USD per night with daily breakfast included and zero hidden booking fees."
+        ]
+      },
+      {
+        type: "image",
+        url: "/rooms/deluxe-room-kitchenette.jpg",
+        caption: "Private kitchenette, refrigerator, dining/work table, and sliding glass doors opening to the balcony in Deluxe Room 03."
+      },
+      {
+        type: "heading",
+        text: "3. Compare All Rooms at Wayside Loft Mirissa"
+      },
+      {
+        type: "paragraph",
+        text: "Every guest has a different travel style, which is why Wayside Loft offers a curated collection of rooms tailored to couples, families, and long-stay digital nomads:"
+      },
+      {
+        type: "list",
+        items: [
+          "Family Loft Room ($60 USD / night): Sleeps up to 4 guests across a ground-floor king suite and upstairs mezzanine loft, with private kitchenette and hot-water en-suite bath.",
+          "Deluxe Balcony Rooms ($50 USD / night): Sleeps 2 guests with king bed, private balcony, kitchenette, refrigerator, dining/work table, A/C, and garden or town views."
+        ]
+      },
+      {
+        type: "heading",
+        text: "Why Travelers Choose Wayside Loft Over Big Mirissa Resorts"
+      },
+      {
+        type: "paragraph",
+        text: "Location makes all the difference in Mirissa. Situated on serene Yatipila Road, Wayside Loft puts you just a 5 to 8-minute walk from Mirissa Beach, Coconut Tree Hill, trendy cafes, supermarkets, and ATMs—while keeping you tucked away from main-road traffic noise at night."
+      },
+      {
+        type: "list",
+        items: [
+          "Complimentary Daily Breakfast: Start every morning with fresh Sri Lankan and continental breakfast options.",
+          "Work-Friendly High-Speed WiFi: Reliable fiber connectivity and quiet in-room workspaces loved by remote workers.",
+          "Everything Under One Roof: Rent our brand-new red 110cc Honda Dio scooters for 2,500 LKR/day or join our partner Mirissa Whale Watching boat tour at an exclusive $48 USD rate.",
+          "Book Direct & Pay On Arrival: Reserve directly on waysideloft.com with no credit card markups, flexible direct support from host Piyal (+94 760 087 674), and free private on-site parking."
+        ]
+      },
+      {
+        type: "heading",
+        text: "How to Book Your Stay in Mirissa"
+      },
+      {
+        type: "paragraph",
+        text: "Peak season in Mirissa (November through April) fills up quickly—especially our new Family Loft Room and Deluxe Kitchenette Suites. Browse real-time availability on our Rooms page or message us directly on WhatsApp to lock in your dates with Pay-On-Arrival flexibility."
+      }
+    ]
+  },
+  {
     slug: "whale-watching-mirissa-best-activity-guide",
     title: "Whale Watching in Mirissa: Why It's the #1 Best Activity in Mirissa (Complete Guide with Wayside Loft)",
     subtitle: "Everything you need to know about spotting Blue Whales, Sperm Whales, and acrobatic spinner dolphins in Mirissa — including official partner rates, morning schedules, and why Wayside Loft offers the finest ocean safari.",

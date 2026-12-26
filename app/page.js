@@ -10,6 +10,8 @@ import LoadingSpinner from "./_ui/LoadingSpinner";
 import { redirect } from "next/navigation";
 import ContactSection from "./_components/ContactSection";
 
+export const dynamic = "force-dynamic";
+
 export const metadata = {
   title: "Wayside Loft | Boutique Guest House & Hotel in Mirissa Sri Lanka",
   description:

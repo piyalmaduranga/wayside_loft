@@ -8,8 +8,20 @@ const SUPABASE_ROOMS_URL = rawStorageUrl
   .replace("/storage/v1/s3", "/storage/v1/object/public/rooms-imgs");
 
 async function Gallery() {
-  const rooms = await getAllRooms();
-  const galleryItems = rooms.slice(0, 6);
+  const rooms = (await getAllRooms()) || [];
+  const featuredInteriorShots = [
+    {
+      id: "family-loft-mezzanine",
+      name: "Family Loft Mezzanine Suite",
+      thumbnail: "/rooms/family-loft-mezzanine.jpg",
+    },
+    {
+      id: "deluxe-room-kitchenette",
+      name: "Deluxe Room Private Kitchenette & Balcony",
+      thumbnail: "/rooms/deluxe-room-kitchenette.jpg",
+    },
+  ];
+  const galleryItems = [...rooms, ...featuredInteriorShots].slice(0, 6);
 
   return (
     <section className="py-16 md:py-24 bg-surface border-b border-border">
@@ -20,9 +32,10 @@ async function Gallery() {
         </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {galleryItems.map((item, index) => {
-            const imageUrl = item.thumbnail?.startsWith("https") 
-              ? item.thumbnail 
-              : `${SUPABASE_ROOMS_URL}/${item.thumbnail}`;
+            const imageUrl =
+              item.thumbnail?.startsWith("http") || item.thumbnail?.startsWith("/")
+                ? item.thumbnail
+                : `${SUPABASE_ROOMS_URL}/${item.thumbnail}`;
 
             return (
               <div 

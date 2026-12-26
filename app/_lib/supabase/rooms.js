@@ -2,9 +2,11 @@ import { getRiskySupabaseClient } from "./supabaseRiskyClient";
 
 export async function getAllRooms() {
   const supabase = getRiskySupabaseClient();
-  let { data: rooms, error } = await supabase.from("rooms").select("*");
-
-  // await new Promise((res) => setTimeout(res, 2000));
+  let { data: rooms, error } = await supabase
+    .from("rooms")
+    .select("*")
+    .eq("available", true)
+    .order("id", { ascending: false });
 
   if (error) {
     console.log({ roomsError: error.message });
@@ -21,7 +23,7 @@ export async function getRoomById(idOrSlug) {
   if (isNumeric) {
     query = query.eq("id", parseInt(idOrSlug, 10));
   } else {
-    query = query.eq("slug", idOrSlug);
+    query = query.eq("slug", idOrSlug).eq("available", true);
   }
 
   let { data: rooms, error } = await query;
@@ -57,10 +59,17 @@ export async function filterRoomsByDate(
 
   const reservations_ids = reservations?.map((item) => item.room_id) ?? [];
 
-  let { data: rooms, rooms_error } = await supabase
+  let query = supabase
     .from("rooms")
     .select("*")
-    .not("id", "in", `(${reservations_ids.join(",")})`);
+    .eq("available", true)
+    .order("id", { ascending: false });
+
+  if (reservations_ids.length > 0) {
+    query = query.not("id", "in", `(${reservations_ids.join(",")})`);
+  }
+
+  let { data: rooms, error: rooms_error } = await query;
 
   return rooms;
 }

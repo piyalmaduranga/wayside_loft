@@ -16,6 +16,24 @@ export async function generateMetadata({ params }) {
   return {
     title: `${post.title} | Wayside Loft Mirissa Blog`,
     description: post.excerpt,
+    ...(post.keywords ? { keywords: post.keywords } : {}),
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      type: "article",
+      images: [
+        {
+          url: post.coverImage,
+          alt: post.imageAlt || post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: [post.coverImage],
+    },
   };
 }
 

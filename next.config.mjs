@@ -51,6 +51,11 @@ const nextConfig = {
         destination: "/",
         permanent: true,
       },
+      {
+        source: "/rooms/wayside-loft-standed-room",
+        destination: "/rooms",
+        permanent: true,
+      },
     ];
   },
 
